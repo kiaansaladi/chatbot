@@ -1,4 +1,4 @@
-mport nltk
+import nltk
 nltk.download('punkt_tab')
 
 import json
